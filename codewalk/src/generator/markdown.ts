@@ -1,0 +1,108 @@
+import { posix, relative, resolve, sep } from "node:path";
+import { topAreas } from "../tour/build.js";
+import { clock, type Chapter, type FileLink, type Tour } from "../types.js";
+
+/** Everything that comes from a recording or an LLM is untrusted text: no HTML, no links, no headings, no tables breaking. */
+export function plain(text: string): string {
+  return text
+    .replace(/[\u0000-\u001f\u007f]+/g, " ")
+    .replace(/[<>]/g, "")
+    .replace(/[\[\]`|]/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+const LANG: Record<string, string> = { ts: "ts", tsx: "tsx", js: "js", mjs: "js", cjs: "js", jsx: "jsx", py: "python", go: "go", rs: "rust", java: "java", kt: "kotlin", rb: "ruby", swift: "swift", sh: "bash" };
+
+function fence(code: string, lang: string): string {
+  let ticks = "```";
+  while (code.includes(ticks)) ticks += "`";
+  return `${ticks}${lang}\n${code}\n${ticks}`;
+}
+
+export interface RenderOptions {
+  /** Folder ARCHITECTURE_TOUR.md will live in. */
+  outDir: string;
+  /** Absolute path of the repository root. */
+  repoRoot: string;
+}
+
+function linkTarget(link: FileLink, opts: RenderOptions): string {
+  const rel = relative(opts.outDir, resolve(opts.repoRoot, link.path)).split(sep).join("/") || ".";
+  const line = link.symbols[0]?.line;
+  return encodeURI(rel) + (line && !link.path.endsWith("/") ? `#L${line}` : "");
+}
+
+function renderLink(link: FileLink, opts: RenderOptions): string {
+  const label = plain(link.path);
+  const syms = link.symbols.slice(0, 3).map((s) => `[\`${plain(s.name)}\`](${linkTarget({ ...link, symbols: [s] }, opts)})`);
+  const head = `[\`${label}\`](${linkTarget(link, opts)})`;
+  const why = link.evidence[0] ? ` — ${plain(link.evidence[0])}` : "";
+  return `- ${head}${syms.length ? ` · ${syms.join(", ")}` : ""}${why}`;
+}
+
+function renderChapter(chapter: Chapter, opts: RenderOptions): string {
+  const out: string[] = [];
+  out.push(`### ${chapter.timestamp} · ${plain(chapter.title)}`, "");
+  if (chapter.screenshot) {
+    const alt = plain(chapter.moment?.reason || chapter.title) || "Screenshot";
+    out.push(`![${alt}](${encodeURI(posix.join(".codewalk", chapter.screenshot))})`, "");
+  }
+  if (chapter.blurb) out.push(plain(chapter.blurb), "");
+  if (chapter.moment?.reason) out.push(`*On screen (${chapter.moment.source}, ${clock(chapter.moment.timestampMs)}): ${plain(chapter.moment.reason)}*`, "");
+  if (chapter.spoken) out.push(`> ${plain(chapter.spoken)}`, "");
+  if (chapter.links.length) {
+    out.push("**Where in the code**", "", ...chapter.links.map((l) => renderLink(l, opts)), "");
+    const withSnippet = chapter.links.find((l) => l.snippet);
+    if (withSnippet?.snippet) {
+      const ext = withSnippet.path.split(".").pop() ?? "";
+      out.push(fence(withSnippet.snippet.text, LANG[ext] ?? ""), "");
+    }
+  }
+  return out.join("\n");
+}
+
+/** Files by how much of the walkthrough they carry. */
+function keyFiles(tour: Tour): Array<{ link: FileLink; at: string[]; total: number }> {
+  const byPath = new Map<string, { link: FileLink; at: string[]; total: number }>();
+  for (const chapter of tour.chapters) {
+    for (const link of chapter.links) {
+      if (link.path.endsWith("/")) continue;
+      const entry = byPath.get(link.path) ?? { link, at: [], total: 0 };
+      entry.at.push(chapter.timestamp);
+      entry.total += link.score;
+      if (link.symbols.length > entry.link.symbols.length) entry.link = link;
+      byPath.set(link.path, entry);
+    }
+  }
+  return [...byPath.values()].sort((a, b) => b.total - a.total || a.link.path.localeCompare(b.link.path)).slice(0, 10);
+}
+
+/** Render the tour as GitHub-friendly Markdown. Output is deterministic: same tour, same bytes. */
+export function renderTourMarkdown(tour: Tour, opts: RenderOptions): string {
+  const out: string[] = [];
+  out.push(`# ${plain(tour.title)}`, "");
+  out.push(`*${clock(tour.source.durationMs)} walkthrough · ${tour.chapters.length} chapters · linked against ${tour.repo.fileCount} files · ${tour.mode === "llm" ? "summaries written with a language model" : "built without a language model"}*`, "");
+  out.push("## Overview", "", plain(tour.summary), "");
+
+  const areas = topAreas(tour.chapters);
+  const files = keyFiles(tour);
+  if (files.length) {
+    out.push("### Key files", "", "| File | Discussed at | Symbols |", "| --- | --- | --- |");
+    for (const { link, at } of files) {
+      const syms = link.symbols.slice(0, 3).map((s) => `\`${plain(s.name)}\``).join(", ") || "—";
+      out.push(`| [\`${plain(link.path)}\`](${linkTarget(link, opts)}) | ${[...new Set(at)].join(", ")} | ${syms} |`);
+    }
+    out.push("");
+  }
+  if (areas.length > 1) out.push(`Areas touched: ${areas.map((a) => `\`${plain(a)}\``).join(" · ")}`, "");
+
+  out.push("## Chapters", "");
+  for (const chapter of tour.chapters) out.push(renderChapter(chapter, opts));
+
+  if (tour.warnings.length) {
+    out.push("## Notes", "", ...tour.warnings.map((w) => `- ${plain(w)}`), "");
+  }
+  out.push("---", "", "Generated by [CodeWalk](codewalk/README.md) from a Clipy recording. Transcript text is quoted as recorded; file links come from matching what was said and shown against this repository.", "");
+  return out.join("\n");
+}

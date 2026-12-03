@@ -1,0 +1,1011 @@
+{
+  "through_ms": 97441,
+  "segments": [
+    {
+      "startMs": 800,
+      "endMs": 1161,
+      "text": "Hi,"
+    },
+    {
+      "startMs": 1345,
+      "endMs": 1623,
+      "text": "this"
+    },
+    {
+      "startMs": 1660,
+      "endMs": 1984,
+      "text": "is"
+    },
+    {
+      "startMs": 2035,
+      "endMs": 2322,
+      "text": "a"
+    },
+    {
+      "startMs": 2360,
+      "endMs": 2675,
+      "text": "quick"
+    },
+    {
+      "startMs": 2725,
+      "endMs": 3003,
+      "text": "tour"
+    },
+    {
+      "startMs": 3040,
+      "endMs": 3364,
+      "text": "of"
+    },
+    {
+      "startMs": 3415,
+      "endMs": 3776,
+      "text": "the"
+    },
+    {
+      "startMs": 3840,
+      "endMs": 4155,
+      "text": "Clipy"
+    },
+    {
+      "startMs": 4205,
+      "endMs": 4520,
+      "text": "local"
+    },
+    {
+      "startMs": 4570,
+      "endMs": 4867,
+      "text": "repository."
+    },
+    {
+      "startMs": 5565,
+      "endMs": 5889,
+      "text": "It"
+    },
+    {
+      "startMs": 5940,
+      "endMs": 6264,
+      "text": "is"
+    },
+    {
+      "startMs": 6315,
+      "endMs": 6602,
+      "text": "a"
+    },
+    {
+      "startMs": 6640,
+      "endMs": 6918,
+      "text": "pnpm"
+    },
+    {
+      "startMs": 6955,
+      "endMs": 7298,
+      "text": "workspace"
+    },
+    {
+      "startMs": 7360,
+      "endMs": 7638,
+      "text": "with"
+    },
+    {
+      "startMs": 7675,
+      "endMs": 7953,
+      "text": "four"
+    },
+    {
+      "startMs": 7990,
+      "endMs": 8250,
+      "text": "TypeScript"
+    },
+    {
+      "startMs": 8285,
+      "endMs": 8591,
+      "text": "packages"
+    },
+    {
+      "startMs": 8640,
+      "endMs": 9001,
+      "text": "and"
+    },
+    {
+      "startMs": 9065,
+      "endMs": 9352,
+      "text": "a"
+    },
+    {
+      "startMs": 9390,
+      "endMs": 9705,
+      "text": "Tauri"
+    },
+    {
+      "startMs": 9755,
+      "endMs": 10024,
+      "text": "desktop"
+    },
+    {
+      "startMs": 10060,
+      "endMs": 10338,
+      "text": "app."
+    },
+    {
+      "startMs": 11025,
+      "endMs": 11312,
+      "text": "I"
+    },
+    {
+      "startMs": 11350,
+      "endMs": 11628,
+      "text": "will"
+    },
+    {
+      "startMs": 11665,
+      "endMs": 11943,
+      "text": "walk"
+    },
+    {
+      "startMs": 11980,
+      "endMs": 12249,
+      "text": "through"
+    },
+    {
+      "startMs": 12285,
+      "endMs": 12646,
+      "text": "how"
+    },
+    {
+      "startMs": 12710,
+      "endMs": 12997,
+      "text": "a"
+    },
+    {
+      "startMs": 13035,
+      "endMs": 13387,
+      "text": "screen"
+    },
+    {
+      "startMs": 13450,
+      "endMs": 13793,
+      "text": "recording"
+    },
+    {
+      "startMs": 13855,
+      "endMs": 14124,
+      "text": "becomes"
+    },
+    {
+      "startMs": 14160,
+      "endMs": 14484,
+      "text": "an"
+    },
+    {
+      "startMs": 14535,
+      "endMs": 14813,
+      "text": "AREC"
+    },
+    {
+      "startMs": 14850,
+      "endMs": 15165,
+      "text": "file."
+    },
+    {
+      "startMs": 17065,
+      "endMs": 17428,
+      "text": "First,"
+    },
+    {
+      "startMs": 17611,
+      "endMs": 17975,
+      "text": "pnpm-workspace.yaml"
+    },
+    {
+      "startMs": 18007,
+      "endMs": 18333,
+      "text": "lists"
+    },
+    {
+      "startMs": 18383,
+      "endMs": 18635,
+      "text": "the"
+    },
+    {
+      "startMs": 18699,
+      "endMs": 19016,
+      "text": "packages"
+    },
+    {
+      "startMs": 19065,
+      "endMs": 19345,
+      "text": "folder,"
+    },
+    {
+      "startMs": 19501,
+      "endMs": 19753,
+      "text": "and"
+    },
+    {
+      "startMs": 19817,
+      "endMs": 20069,
+      "text": "the"
+    },
+    {
+      "startMs": 20133,
+      "endMs": 20422,
+      "text": "root"
+    },
+    {
+      "startMs": 20459,
+      "endMs": 20804,
+      "text": "package.json"
+    },
+    {
+      "startMs": 20865,
+      "endMs": 21117,
+      "text": "has"
+    },
+    {
+      "startMs": 21181,
+      "endMs": 21433,
+      "text": "the"
+    },
+    {
+      "startMs": 21497,
+      "endMs": 21823,
+      "text": "build"
+    },
+    {
+      "startMs": 21873,
+      "endMs": 22125,
+      "text": "and"
+    },
+    {
+      "startMs": 22189,
+      "endMs": 22478,
+      "text": "test"
+    },
+    {
+      "startMs": 22515,
+      "endMs": 22832,
+      "text": "scripts."
+    },
+    {
+      "startMs": 24731,
+      "endMs": 25096,
+      "text": "Recording"
+    },
+    {
+      "startMs": 25158,
+      "endMs": 25412,
+      "text": "starts"
+    },
+    {
+      "startMs": 25475,
+      "endMs": 25821,
+      "text": "in"
+    },
+    {
+      "startMs": 25872,
+      "endMs": 26135,
+      "text": "the"
+    },
+    {
+      "startMs": 26199,
+      "endMs": 26490,
+      "text": "capture"
+    },
+    {
+      "startMs": 26526,
+      "endMs": 26854,
+      "text": "package."
+    },
+    {
+      "startMs": 27553,
+      "endMs": 27890,
+      "text": "Build"
+    },
+    {
+      "startMs": 27940,
+      "endMs": 28194,
+      "text": "ffmpeg"
+    },
+    {
+      "startMs": 28257,
+      "endMs": 28557,
+      "text": "args"
+    },
+    {
+      "startMs": 28594,
+      "endMs": 28940,
+      "text": "in"
+    },
+    {
+      "startMs": 28991,
+      "endMs": 29264,
+      "text": "ffmpegArgs.ts"
+    },
+    {
+      "startMs": 29298,
+      "endMs": 29552,
+      "text": "builds"
+    },
+    {
+      "startMs": 29615,
+      "endMs": 29878,
+      "text": "the"
+    },
+    {
+      "startMs": 29942,
+      "endMs": 30196,
+      "text": "ffmpeg"
+    },
+    {
+      "startMs": 30259,
+      "endMs": 30550,
+      "text": "command"
+    },
+    {
+      "startMs": 30586,
+      "endMs": 30849,
+      "text": "for"
+    },
+    {
+      "startMs": 30913,
+      "endMs": 31167,
+      "text": "macOS,"
+    },
+    {
+      "startMs": 31350,
+      "endMs": 31641,
+      "text": "Windows"
+    },
+    {
+      "startMs": 31677,
+      "endMs": 31940,
+      "text": "and"
+    },
+    {
+      "startMs": 32004,
+      "endMs": 32258,
+      "text": "Linux,"
+    },
+    {
+      "startMs": 32441,
+      "endMs": 32704,
+      "text": "and"
+    },
+    {
+      "startMs": 32768,
+      "endMs": 33068,
+      "text": "pick"
+    },
+    {
+      "startMs": 33105,
+      "endMs": 33405,
+      "text": "H264"
+    },
+    {
+      "startMs": 33442,
+      "endMs": 33733,
+      "text": "encoder"
+    },
+    {
+      "startMs": 33769,
+      "endMs": 34060,
+      "text": "chooses"
+    },
+    {
+      "startMs": 34096,
+      "endMs": 34433,
+      "text": "which"
+    },
+    {
+      "startMs": 34483,
+      "endMs": 34774,
+      "text": "encoder"
+    },
+    {
+      "startMs": 34810,
+      "endMs": 35156,
+      "text": "to"
+    },
+    {
+      "startMs": 35207,
+      "endMs": 35507,
+      "text": "use."
+    },
+    {
+      "startMs": 37394,
+      "endMs": 37705,
+      "text": "Next"
+    },
+    {
+      "startMs": 37742,
+      "endMs": 38016,
+      "text": "the"
+    },
+    {
+      "startMs": 38080,
+      "endMs": 38428,
+      "text": "audio"
+    },
+    {
+      "startMs": 38478,
+      "endMs": 38789,
+      "text": "goes"
+    },
+    {
+      "startMs": 38826,
+      "endMs": 39183,
+      "text": "to"
+    },
+    {
+      "startMs": 39234,
+      "endMs": 39508,
+      "text": "the"
+    },
+    {
+      "startMs": 39572,
+      "endMs": 39865,
+      "text": "transcribe"
+    },
+    {
+      "startMs": 39900,
+      "endMs": 40239,
+      "text": "package."
+    },
+    {
+      "startMs": 40938,
+      "endMs": 41231,
+      "text": "Transcribe"
+    },
+    {
+      "startMs": 41266,
+      "endMs": 41614,
+      "text": "local"
+    },
+    {
+      "startMs": 41664,
+      "endMs": 41975,
+      "text": "runs"
+    },
+    {
+      "startMs": 42012,
+      "endMs": 42369,
+      "text": "an"
+    },
+    {
+      "startMs": 42420,
+      "endMs": 42676,
+      "text": "on-device"
+    },
+    {
+      "startMs": 42738,
+      "endMs": 43003,
+      "text": "speech"
+    },
+    {
+      "startMs": 43066,
+      "endMs": 43331,
+      "text": "model,"
+    },
+    {
+      "startMs": 43514,
+      "endMs": 43788,
+      "text": "and"
+    },
+    {
+      "startMs": 43852,
+      "endMs": 44126,
+      "text": "the"
+    },
+    {
+      "startMs": 44190,
+      "endMs": 44446,
+      "text": "providers"
+    },
+    {
+      "startMs": 44508,
+      "endMs": 44773,
+      "text": "folder"
+    },
+    {
+      "startMs": 44836,
+      "endMs": 45138,
+      "text": "handles"
+    },
+    {
+      "startMs": 45174,
+      "endMs": 45439,
+      "text": "hosted"
+    },
+    {
+      "startMs": 45502,
+      "endMs": 45841,
+      "text": "services"
+    },
+    {
+      "startMs": 45890,
+      "endMs": 46201,
+      "text": "like"
+    },
+    {
+      "startMs": 46238,
+      "endMs": 46577,
+      "text": "Deepgram"
+    },
+    {
+      "startMs": 46626,
+      "endMs": 46900,
+      "text": "and"
+    },
+    {
+      "startMs": 46964,
+      "endMs": 47266,
+      "text": "OpenAI."
+    },
+    {
+      "startMs": 49152,
+      "endMs": 49437,
+      "text": "The"
+    },
+    {
+      "startMs": 49501,
+      "endMs": 49814,
+      "text": "moments"
+    },
+    {
+      "startMs": 49850,
+      "endMs": 50163,
+      "text": "package"
+    },
+    {
+      "startMs": 50199,
+      "endMs": 50512,
+      "text": "decides"
+    },
+    {
+      "startMs": 50548,
+      "endMs": 50907,
+      "text": "which"
+    },
+    {
+      "startMs": 50957,
+      "endMs": 51233,
+      "text": "frames"
+    },
+    {
+      "startMs": 51296,
+      "endMs": 51609,
+      "text": "deserve"
+    },
+    {
+      "startMs": 51645,
+      "endMs": 51976,
+      "text": "a"
+    },
+    {
+      "startMs": 52014,
+      "endMs": 52355,
+      "text": "screenshot."
+    },
+    {
+      "startMs": 53053,
+      "endMs": 53375,
+      "text": "Plan"
+    },
+    {
+      "startMs": 53412,
+      "endMs": 53725,
+      "text": "moments"
+    },
+    {
+      "startMs": 53761,
+      "endMs": 54129,
+      "text": "in"
+    },
+    {
+      "startMs": 54180,
+      "endMs": 54530,
+      "text": "index.ts"
+    },
+    {
+      "startMs": 54579,
+      "endMs": 54929,
+      "text": "combines"
+    },
+    {
+      "startMs": 54978,
+      "endMs": 55319,
+      "text": "highlights,"
+    },
+    {
+      "startMs": 55487,
+      "endMs": 55754,
+      "text": "drawings,"
+    },
+    {
+      "startMs": 55936,
+      "endMs": 56212,
+      "text": "clicks"
+    },
+    {
+      "startMs": 56275,
+      "endMs": 56560,
+      "text": "and"
+    },
+    {
+      "startMs": 56624,
+      "endMs": 56937,
+      "text": "pointer"
+    },
+    {
+      "startMs": 56973,
+      "endMs": 57249,
+      "text": "rests."
+    },
+    {
+      "startMs": 59162,
+      "endMs": 59523,
+      "text": "Settings"
+    },
+    {
+      "startMs": 59572,
+      "endMs": 59905,
+      "text": "live"
+    },
+    {
+      "startMs": 59942,
+      "endMs": 60201,
+      "text": "in"
+    },
+    {
+      "startMs": 60252,
+      "endMs": 60548,
+      "text": "the"
+    },
+    {
+      "startMs": 60612,
+      "endMs": 60899,
+      "text": "config"
+    },
+    {
+      "startMs": 60962,
+      "endMs": 61323,
+      "text": "package."
+    },
+    {
+      "startMs": 62022,
+      "endMs": 62355,
+      "text": "Load"
+    },
+    {
+      "startMs": 62392,
+      "endMs": 62679,
+      "text": "config"
+    },
+    {
+      "startMs": 62742,
+      "endMs": 62992,
+      "text": "reads"
+    },
+    {
+      "startMs": 63042,
+      "endMs": 63338,
+      "text": "the"
+    },
+    {
+      "startMs": 63402,
+      "endMs": 63735,
+      "text": "JSON"
+    },
+    {
+      "startMs": 63772,
+      "endMs": 64022,
+      "text": "file,"
+    },
+    {
+      "startMs": 64192,
+      "endMs": 64488,
+      "text": "and"
+    },
+    {
+      "startMs": 64552,
+      "endMs": 64904,
+      "text": "environment"
+    },
+    {
+      "startMs": 64952,
+      "endMs": 65230,
+      "text": "variables"
+    },
+    {
+      "startMs": 65292,
+      "endMs": 65625,
+      "text": "like"
+    },
+    {
+      "startMs": 65662,
+      "endMs": 65958,
+      "text": "the"
+    },
+    {
+      "startMs": 66022,
+      "endMs": 66272,
+      "text": "model"
+    },
+    {
+      "startMs": 66322,
+      "endMs": 66683,
+      "text": "provider"
+    },
+    {
+      "startMs": 66732,
+      "endMs": 67093,
+      "text": "override"
+    },
+    {
+      "startMs": 67142,
+      "endMs": 67438,
+      "text": "it,"
+    },
+    {
+      "startMs": 67622,
+      "endMs": 67881,
+      "text": "so"
+    },
+    {
+      "startMs": 67932,
+      "endMs": 68274,
+      "text": "a"
+    },
+    {
+      "startMs": 68312,
+      "endMs": 68562,
+      "text": "local"
+    },
+    {
+      "startMs": 68612,
+      "endMs": 68862,
+      "text": "model"
+    },
+    {
+      "startMs": 68912,
+      "endMs": 69208,
+      "text": "can"
+    },
+    {
+      "startMs": 69272,
+      "endMs": 69605,
+      "text": "pick"
+    },
+    {
+      "startMs": 69642,
+      "endMs": 69929,
+      "text": "spoken"
+    },
+    {
+      "startMs": 69992,
+      "endMs": 70353,
+      "text": "moments."
+    },
+    {
+      "startMs": 72252,
+      "endMs": 72587,
+      "text": "Finally"
+    },
+    {
+      "startMs": 72623,
+      "endMs": 72930,
+      "text": "the"
+    },
+    {
+      "startMs": 72994,
+      "endMs": 73329,
+      "text": "desktop"
+    },
+    {
+      "startMs": 73365,
+      "endMs": 73709,
+      "text": "app."
+    },
+    {
+      "startMs": 74396,
+      "endMs": 74666,
+      "text": "In"
+    },
+    {
+      "startMs": 74717,
+      "endMs": 75015,
+      "text": "mod.rs"
+    },
+    {
+      "startMs": 75078,
+      "endMs": 75339,
+      "text": "under"
+    },
+    {
+      "startMs": 75389,
+      "endMs": 75687,
+      "text": "local,"
+    },
+    {
+      "startMs": 75870,
+      "endMs": 76131,
+      "text": "write"
+    },
+    {
+      "startMs": 76181,
+      "endMs": 76525,
+      "text": "arec"
+    },
+    {
+      "startMs": 76562,
+      "endMs": 76860,
+      "text": "builds"
+    },
+    {
+      "startMs": 76923,
+      "endMs": 77194,
+      "text": "recording.arec:"
+    },
+    {
+      "startMs": 77254,
+      "endMs": 77561,
+      "text": "the"
+    },
+    {
+      "startMs": 77625,
+      "endMs": 77960,
+      "text": "moments"
+    },
+    {
+      "startMs": 77996,
+      "endMs": 78248,
+      "text": "section,"
+    },
+    {
+      "startMs": 78417,
+      "endMs": 78724,
+      "text": "the"
+    },
+    {
+      "startMs": 78788,
+      "endMs": 79068,
+      "text": "interactions"
+    },
+    {
+      "startMs": 79129,
+      "endMs": 79436,
+      "text": "and"
+    },
+    {
+      "startMs": 79500,
+      "endMs": 79807,
+      "text": "the"
+    },
+    {
+      "startMs": 79871,
+      "endMs": 80234,
+      "text": "transcript."
+    },
+    {
+      "startMs": 82132,
+      "endMs": 82450,
+      "text": "And"
+    },
+    {
+      "startMs": 82514,
+      "endMs": 82795,
+      "text": "CI"
+    },
+    {
+      "startMs": 82846,
+      "endMs": 83127,
+      "text": "in"
+    },
+    {
+      "startMs": 83178,
+      "endMs": 83487,
+      "text": "ci.yml"
+    },
+    {
+      "startMs": 83550,
+      "endMs": 83896,
+      "text": "builds,"
+    },
+    {
+      "startMs": 84052,
+      "endMs": 84407,
+      "text": "type"
+    },
+    {
+      "startMs": 84444,
+      "endMs": 84753,
+      "text": "checks"
+    },
+    {
+      "startMs": 84816,
+      "endMs": 85134,
+      "text": "and"
+    },
+    {
+      "startMs": 85198,
+      "endMs": 85470,
+      "text": "tests"
+    },
+    {
+      "startMs": 85520,
+      "endMs": 85838,
+      "text": "the"
+    },
+    {
+      "startMs": 85902,
+      "endMs": 86165,
+      "text": "packages"
+    },
+    {
+      "startMs": 86214,
+      "endMs": 86495,
+      "text": "on"
+    },
+    {
+      "startMs": 86546,
+      "endMs": 86855,
+      "text": "Linux."
+    },
+    {
+      "startMs": 88768,
+      "endMs": 89134,
+      "text": "That"
+    },
+    {
+      "startMs": 89171,
+      "endMs": 89463,
+      "text": "is"
+    },
+    {
+      "startMs": 89514,
+      "endMs": 89843,
+      "text": "the"
+    },
+    {
+      "startMs": 89907,
+      "endMs": 90190,
+      "text": "tour:"
+    },
+    {
+      "startMs": 90240,
+      "endMs": 90597,
+      "text": "record,"
+    },
+    {
+      "startMs": 90753,
+      "endMs": 91018,
+      "text": "transcribe,"
+    },
+    {
+      "startMs": 91186,
+      "endMs": 91552,
+      "text": "pick"
+    },
+    {
+      "startMs": 91589,
+      "endMs": 91863,
+      "text": "moments,"
+    },
+    {
+      "startMs": 92032,
+      "endMs": 92315,
+      "text": "write"
+    },
+    {
+      "startMs": 92365,
+      "endMs": 92694,
+      "text": "the"
+    },
+    {
+      "startMs": 92758,
+      "endMs": 93041,
+      "text": "AREC."
+    }
+  ],
+  "gaps": []
+}

@@ -1,0 +1,564 @@
+{
+  "version": 1,
+  "title": "Tour of the Clipy local repository",
+  "mode": "deterministic",
+  "source": {
+    "arec": "../../fixtures/clipy-tour/recording.arec",
+    "durationMs": 97441,
+    "recordingId": "codewalk-demo-clipy-tour",
+    "description": "Synthetic walkthrough of the Clipy local repository, written for CodeWalk's offline demo. Nobody recorded it."
+  },
+  "repo": {
+    "root": "../../..",
+    "fileCount": 396
+  },
+  "summary": "A 01:37 walkthrough in 8 chapters. Synthetic walkthrough of the Clipy local repository, written for CodeWalk's offline demo. Nobody recorded it. It opens: “Hi, this is a quick tour of the Clipy local repository. It is a pnpm workspace with four TypeScript packages and a Tauri desktop app.” Most of the time is spent in `packages/capture`, `desktop/src-tauri`, `(repo root)`, `desktop`, `.github/workflows`.",
+  "chapters": [
+    {
+      "id": "c01",
+      "index": 0,
+      "title": "Introduction: This is a quick tour of the Clipy…",
+      "startMs": 0,
+      "endMs": 17065,
+      "timestamp": "00:00",
+      "spoken": "Hi, this is a quick tour of the Clipy local repository. It is a pnpm workspace with four TypeScript packages and a Tauri desktop app. I will walk through how a screen recording becomes an AREC file.",
+      "moment": null,
+      "screenshot": null,
+      "blurb": null,
+      "links": [
+        {
+          "path": "pnpm-workspace.yaml",
+          "score": 3.5,
+          "evidence": [
+            "said \"pnpm workspace\" (pnpm-workspace.yaml)"
+          ],
+          "symbols": [],
+          "snippet": null
+        },
+        {
+          "path": "desktop/pnpm-workspace.yaml",
+          "score": 3.5,
+          "evidence": [
+            "said \"pnpm workspace\" (pnpm-workspace.yaml)"
+          ],
+          "symbols": [],
+          "snippet": null
+        }
+      ]
+    },
+    {
+      "id": "c02",
+      "index": 1,
+      "title": "pnpm-workspace.yaml: First, pnpm-workspace.yaml lists the packages folder, and the…",
+      "startMs": 17065,
+      "endMs": 24731,
+      "timestamp": "00:17",
+      "spoken": "First, pnpm-workspace.yaml lists the packages folder, and the root package.json has the build and test scripts.",
+      "moment": {
+        "timestampMs": 20065,
+        "frameTimeMs": 20085,
+        "source": "click",
+        "reason": "Clicked \"pnpm-workspace.yaml\"",
+        "frame": "frames/000000020065.jpg",
+        "pointer": {
+          "x": 0.0712,
+          "y": 0.1304
+        }
+      },
+      "screenshot": "assets/chapter-02-00m17s.jpg",
+      "blurb": null,
+      "links": [
+        {
+          "path": "pnpm-workspace.yaml",
+          "score": 18,
+          "evidence": [
+            "said pnpm-workspace.yaml",
+            "said \"pnpm workspace\" (pnpm-workspace.yaml)"
+          ],
+          "symbols": [],
+          "snippet": null
+        },
+        {
+          "path": "desktop/pnpm-workspace.yaml",
+          "score": 18,
+          "evidence": [
+            "said pnpm-workspace.yaml",
+            "said \"pnpm workspace\" (pnpm-workspace.yaml)"
+          ],
+          "symbols": [],
+          "snippet": null
+        }
+      ]
+    },
+    {
+      "id": "c03",
+      "index": 2,
+      "title": "buildFfmpegArgs (ffmpegArgs.ts): Recording starts in the capture package",
+      "startMs": 24731,
+      "endMs": 37394,
+      "timestamp": "00:24",
+      "spoken": "Recording starts in the capture package. Build ffmpeg args in ffmpegArgs.ts builds the ffmpeg command for macOS, Windows and Linux, and pick H264 encoder chooses which encoder to use.",
+      "moment": {
+        "timestampMs": 27731,
+        "frameTimeMs": 27751,
+        "source": "flare",
+        "reason": "Highlights this spot",
+        "frame": "frames/000000027731.jpg",
+        "pointer": {
+          "x": 0.3318,
+          "y": 0.4521
+        }
+      },
+      "screenshot": "assets/chapter-03-00m24s.jpg",
+      "blurb": null,
+      "links": [
+        {
+          "path": "packages/capture/src/ffmpegArgs.ts",
+          "score": 37.25,
+          "evidence": [
+            "said ffmpegArgs.ts",
+            "said \"ffmpeg args\" (ffmpegArgs.ts)",
+            "said \"build ffmpeg args\" (function buildFfmpegArgs)",
+            "said \"pick h264 encoder\" (function pickH264Encoder)"
+          ],
+          "symbols": [
+            {
+              "name": "buildFfmpegArgs",
+              "kind": "function",
+              "line": 151
+            },
+            {
+              "name": "pickH264Encoder",
+              "kind": "function",
+              "line": 53
+            },
+            {
+              "name": "H264Encoder",
+              "kind": "type",
+              "line": 10
+            }
+          ],
+          "snippet": {
+            "startLine": 150,
+            "endLine": 158,
+            "text": " */\nexport function buildFfmpegArgs(plan: CapturePlan): string[] {\n  const args = [\"-hide_banner\", \"-loglevel\", \"info\", \"-nostats\", \"-y\"];\n  const video = videoInputArgs(plan.video, plan.fps, plan.cursor);\n  args.push(...video);\n  let audioMap: string | null = null;\n  if (plan.video.backend === \"avfoundation\") {\n    const audio = plan.audio?.backend === \"avfoundation\" ? plan.audio.device : \"none\";\n    args.push(\"-i\", `${plan.video.device}:${audio}`);"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c04",
+      "index": 3,
+      "title": "transcribeLocal (local.ts): Next the audio goes to the transcribe package",
+      "startMs": 37394,
+      "endMs": 49152,
+      "timestamp": "00:37",
+      "spoken": "Next the audio goes to the transcribe package. Transcribe local runs an on-device speech model, and the providers folder handles hosted services like Deepgram and OpenAI.",
+      "moment": {
+        "timestampMs": 40394,
+        "frameTimeMs": 40414,
+        "source": "draw",
+        "reason": "Circles this function",
+        "frame": "frames/000000040394.jpg",
+        "pointer": {
+          "x": 0.3902,
+          "y": 0.4107
+        }
+      },
+      "screenshot": "assets/chapter-04-00m37s.jpg",
+      "blurb": null,
+      "links": [
+        {
+          "path": "packages/transcribe/src/local.ts",
+          "score": 5.74,
+          "evidence": [
+            "said \"transcribe local\" (function transcribeLocal)",
+            "it lives in packages/transcribe, which you talked about"
+          ],
+          "symbols": [
+            {
+              "name": "transcribeLocal",
+              "kind": "function",
+              "line": 186
+            }
+          ],
+          "snippet": {
+            "startLine": 185,
+            "endLine": 193,
+            "text": "\nexport async function transcribeLocal(\n  input: AudioInput,\n  model: LocalModelId,\n  modelDir?: string,\n  speechEngine?: string,\n  threads?: number,\n): Promise<EngineOutput> {\n  const numThreads = resolveThreads(threads);"
+          }
+        },
+        {
+          "path": "desktop/src-tauri/crates/clipy-local-stt/src/local.rs",
+          "score": 4.24,
+          "evidence": [
+            "said \"transcribe local\" (function transcribe_local)"
+          ],
+          "symbols": [
+            {
+              "name": "transcribe_local",
+              "kind": "function",
+              "line": 63
+            }
+          ],
+          "snippet": {
+            "startLine": 62,
+            "endLine": 70,
+            "text": "/// downloaded here.\npub fn transcribe_local(\n    pcm: &[f32],\n    model: LocalModelId,\n    model_dir: Option<&Path>,\n    progress: &mut dyn FnMut(f64),\n    cancel: &CancelToken,\n) -> Result<Transcript> {\n    let status = model_status(model, model_dir);"
+          }
+        },
+        {
+          "path": "desktop/src-tauri/crates/clipy-local-stt/src/providers/mod.rs",
+          "score": 4,
+          "evidence": [
+            "said \"openai\" (function openai)",
+            "it lives in desktop/src-tauri/crates/clipy-local-stt/src/providers, which you talked about"
+          ],
+          "symbols": [
+            {
+              "name": "openai",
+              "kind": "function",
+              "line": 76
+            }
+          ],
+          "snippet": {
+            "startLine": 75,
+            "endLine": 83,
+            "text": "    /// OpenAI's own endpoint with `whisper-1`.\n    pub fn openai(api_key: impl Into<String>) -> Self {\n        ProviderConfig::OpenAiCompatible {\n            base_url: OPENAI_BASE_URL.into(),\n            api_key: api_key.into(),\n            model: OPENAI_DEFAULT_MODEL.into(),\n        }\n    }\n"
+          }
+        },
+        {
+          "path": "desktop/src-tauri/crates/clipy-local-stt/src/providers/tests.rs",
+          "score": 4,
+          "evidence": [
+            "said \"audio\" (function audio)",
+            "it lives in desktop/src-tauri/crates/clipy-local-stt/src/providers, which you talked about"
+          ],
+          "symbols": [
+            {
+              "name": "audio",
+              "kind": "function",
+              "line": 18
+            }
+          ],
+          "snippet": {
+            "startLine": 17,
+            "endLine": 25,
+            "text": "/// Loud \"speech\" with silent stretches at the given seconds.\nfn audio(total_sec: f64, quiet: &[(f64, f64)]) -> Vec<f32> {\n    let n = (total_sec * SAMPLE_RATE as f64) as usize;\n    (0..n)\n        .map(|i| {\n            let t = i as f64 / SAMPLE_RATE as f64;\n            if quiet.iter().any(|(a, b)| t >= *a && t < *b) {\n                0.0\n            } else if i % 2 == 0 {"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c05",
+      "index": 4,
+      "title": "planMoments (index.ts): The moments package decides which frames deserve a…",
+      "startMs": 49152,
+      "endMs": 59162,
+      "timestamp": "00:49",
+      "spoken": "The moments package decides which frames deserve a screenshot. Plan moments in index.ts combines highlights, drawings, clicks and pointer rests.",
+      "moment": {
+        "timestampMs": 52152,
+        "frameTimeMs": 52172,
+        "source": "flare",
+        "reason": "Highlights this spot",
+        "frame": "frames/000000052152.jpg",
+        "pointer": {
+          "x": 0.2744,
+          "y": 0.4388
+        }
+      },
+      "screenshot": "assets/chapter-05-00m49s.jpg",
+      "blurb": null,
+      "links": [
+        {
+          "path": "packages/moments/src/index.ts",
+          "score": 9.3,
+          "evidence": [
+            "said \"plan moments\" (function planMoments)",
+            "said index.ts",
+            "it lives in packages/moments, which you talked about"
+          ],
+          "symbols": [
+            {
+              "name": "planMoments",
+              "kind": "function",
+              "line": 173
+            }
+          ],
+          "snippet": {
+            "startLine": 172,
+            "endLine": 180,
+            "text": "\nexport async function planMoments(input: LocalMomentInput, options: PlanOptions = {}): Promise<PlanResult> {\n  const raw = input as { interactions?: unknown };\n  const bounded =\n    Array.isArray(raw.interactions) && raw.interactions.length > MAX_PLANNER_INTERACTIONS\n      ? { ...input, interactions: boundInteractions(input.interactions) }\n      : input;\n  const parsed = localMomentInput.parse(bounded);\n  const provider = options.provider ?? null;"
+          }
+        },
+        {
+          "path": "examples/plan-moments.mjs",
+          "score": 7,
+          "evidence": [
+            "said \"plan moments\" (plan-moments.mjs)"
+          ],
+          "symbols": [],
+          "snippet": null
+        }
+      ]
+    },
+    {
+      "id": "c06",
+      "index": 5,
+      "title": "loadConfig (index.ts): Settings live in the config package",
+      "startMs": 59162,
+      "endMs": 72252,
+      "timestamp": "00:59",
+      "spoken": "Settings live in the config package. Load config reads the JSON file, and environment variables like the model provider override it, so a local model can pick spoken moments.",
+      "moment": {
+        "timestampMs": 62162,
+        "frameTimeMs": 62182,
+        "source": "click",
+        "reason": "Clicked \"index.ts\"",
+        "frame": "frames/000000062162.jpg",
+        "pointer": {
+          "x": 0.1138,
+          "y": 0.2976
+        }
+      },
+      "screenshot": "assets/chapter-06-00m59s.jpg",
+      "blurb": null,
+      "links": [
+        {
+          "path": "packages/config/src/index.ts",
+          "score": 10.88,
+          "evidence": [
+            "said \"load config\" (function loadConfig)",
+            "caption index.ts",
+            "it lives in packages/config, which you talked about"
+          ],
+          "symbols": [
+            {
+              "name": "loadConfig",
+              "kind": "function",
+              "line": 366
+            }
+          ],
+          "snippet": {
+            "startLine": 365,
+            "endLine": 373,
+            "text": " */\nexport function loadConfig(env: NodeJS.ProcessEnv = process.env): LocalConfig {\n  const path = configPath(env);\n  const stored = readStored(path);\n  const { model, modelPreset } = resolveModel(stored.model, env, path);\n  return { model, modelPreset, transcription: resolveTranscription(stored.transcription, env, path), telemetry: false };\n}\n\n/**"
+          }
+        },
+        {
+          "path": "packages/moments/src/llm.ts",
+          "score": 7.5,
+          "evidence": [
+            "said \"model provider\" (interface ModelProvider)",
+            "it lives in packages/moments, which you talked about"
+          ],
+          "symbols": [
+            {
+              "name": "ModelProvider",
+              "kind": "interface",
+              "line": 19
+            }
+          ],
+          "snippet": {
+            "startLine": 18,
+            "endLine": 26,
+            "text": "\nexport interface ModelProvider {\n  /** Base URL up to and including `/v1` (or the provider's equivalent). */\n  baseUrl: string;\n  apiKey?: string;\n  model: string;\n  /** Extra headers, e.g. OpenRouter's HTTP-Referer / X-Title. */\n  headers?: Record<string, string>;\n}"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c07",
+      "index": 6,
+      "title": "write_arec (mod.rs): Finally the desktop app",
+      "startMs": 72252,
+      "endMs": 82132,
+      "timestamp": "01:12",
+      "spoken": "Finally the desktop app. In mod.rs under local, write arec builds recording.arec: the moments section, the interactions and the transcript.",
+      "moment": {
+        "timestampMs": 75252,
+        "frameTimeMs": 75272,
+        "source": "flare",
+        "reason": "Highlights this spot",
+        "frame": "frames/000000075252.jpg",
+        "pointer": {
+          "x": 0.2126,
+          "y": 0.4752
+        }
+      },
+      "screenshot": "assets/chapter-07-01m12s.jpg",
+      "blurb": null,
+      "links": [
+        {
+          "path": "desktop/src-tauri/src/local/mod.rs",
+          "score": 12.51,
+          "evidence": [
+            "said \"write arec\" (function write_arec)",
+            "said mod.rs",
+            "said \"moments\" (type Moment)",
+            "said \"transcript\" (type Transcript)"
+          ],
+          "symbols": [
+            {
+              "name": "write_arec",
+              "kind": "function",
+              "line": 1992
+            },
+            {
+              "name": "Moment",
+              "kind": "type",
+              "line": 152
+            },
+            {
+              "name": "Transcript",
+              "kind": "type",
+              "line": 144
+            }
+          ],
+          "snippet": {
+            "startLine": 1991,
+            "endLine": 1999,
+            "text": "\nfn write_arec(\n    dir: &Path,\n    metadata: &Value,\n    transcript: &Transcript,\n    interactions: &Value,\n    frames: &[Value],\n    completion: &str,\n) -> Result<()> {"
+          }
+        },
+        {
+          "path": "packages/moments/",
+          "score": 2.5,
+          "evidence": [
+            "said the \"moments\" folder"
+          ],
+          "symbols": [],
+          "snippet": null
+        }
+      ]
+    },
+    {
+      "id": "c08",
+      "index": 7,
+      "title": "ci.yml: CI in ci.yml builds, type checks and tests…",
+      "startMs": 82132,
+      "endMs": 97441,
+      "timestamp": "01:22",
+      "spoken": "And CI in ci.yml builds, type checks and tests the packages on Linux. That is the tour: record, transcribe, pick moments, write the AREC.",
+      "moment": {
+        "timestampMs": 85132,
+        "frameTimeMs": 85152,
+        "source": "click",
+        "reason": "Clicked \"ci.yml\"",
+        "frame": "frames/000000085132.jpg",
+        "pointer": {
+          "x": 0.0987,
+          "y": 0.1612
+        }
+      },
+      "screenshot": "assets/chapter-08-01m22s.jpg",
+      "blurb": null,
+      "links": [
+        {
+          "path": ".github/workflows/ci.yml",
+          "score": 20.25,
+          "evidence": [
+            "said ci.yml"
+          ],
+          "symbols": [],
+          "snippet": null
+        },
+        {
+          "path": "plugins/record/",
+          "score": 2.5,
+          "evidence": [
+            "said the \"record\" folder"
+          ],
+          "symbols": [],
+          "snippet": null
+        }
+      ]
+    }
+  ],
+  "transcript": [
+    {
+      "startMs": 800,
+      "endMs": 4867,
+      "text": "Hi, this is a quick tour of the Clipy local repository."
+    },
+    {
+      "startMs": 5565,
+      "endMs": 10338,
+      "text": "It is a pnpm workspace with four TypeScript packages and a Tauri desktop app."
+    },
+    {
+      "startMs": 11025,
+      "endMs": 15165,
+      "text": "I will walk through how a screen recording becomes an AREC file."
+    },
+    {
+      "startMs": 17065,
+      "endMs": 22832,
+      "text": "First, pnpm-workspace.yaml lists the packages folder, and the root package.json has the build and test scripts."
+    },
+    {
+      "startMs": 24731,
+      "endMs": 26854,
+      "text": "Recording starts in the capture package."
+    },
+    {
+      "startMs": 27553,
+      "endMs": 35507,
+      "text": "Build ffmpeg args in ffmpegArgs.ts builds the ffmpeg command for macOS, Windows and Linux, and pick H264 encoder chooses which encoder to use."
+    },
+    {
+      "startMs": 37394,
+      "endMs": 40239,
+      "text": "Next the audio goes to the transcribe package."
+    },
+    {
+      "startMs": 40938,
+      "endMs": 47266,
+      "text": "Transcribe local runs an on-device speech model, and the providers folder handles hosted services like Deepgram and OpenAI."
+    },
+    {
+      "startMs": 49152,
+      "endMs": 52355,
+      "text": "The moments package decides which frames deserve a screenshot."
+    },
+    {
+      "startMs": 53053,
+      "endMs": 57249,
+      "text": "Plan moments in index.ts combines highlights, drawings, clicks and pointer rests."
+    },
+    {
+      "startMs": 59162,
+      "endMs": 61323,
+      "text": "Settings live in the config package."
+    },
+    {
+      "startMs": 62022,
+      "endMs": 70353,
+      "text": "Load config reads the JSON file, and environment variables like the model provider override it, so a local model can pick spoken moments."
+    },
+    {
+      "startMs": 72252,
+      "endMs": 73709,
+      "text": "Finally the desktop app."
+    },
+    {
+      "startMs": 74396,
+      "endMs": 80234,
+      "text": "In mod.rs under local, write arec builds recording.arec: the moments section, the interactions and the transcript."
+    },
+    {
+      "startMs": 82132,
+      "endMs": 86855,
+      "text": "And CI in ci.yml builds, type checks and tests the packages on Linux."
+    },
+    {
+      "startMs": 88768,
+      "endMs": 93041,
+      "text": "That is the tour: record, transcribe, pick moments, write the AREC."
+    }
+  ],
+  "warnings": [
+    "AREC capture gap: Video file is not included in this fixture."
+  ]
+}

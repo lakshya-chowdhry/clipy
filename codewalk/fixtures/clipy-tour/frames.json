@@ -1,0 +1,72 @@
+[
+  {
+    "timestampMs": 20065,
+    "frameAtMs": 20065,
+    "frameTimeMs": 20085,
+    "frame": "frames/000000020065.jpg",
+    "reason": "Clicked \"pnpm-workspace.yaml\"",
+    "source": "click",
+    "x": 0.0712,
+    "y": 0.1304
+  },
+  {
+    "timestampMs": 27731,
+    "frameAtMs": 27731,
+    "frameTimeMs": 27751,
+    "frame": "frames/000000027731.jpg",
+    "reason": "Highlights this spot",
+    "source": "flare",
+    "x": 0.3318,
+    "y": 0.4521
+  },
+  {
+    "timestampMs": 40394,
+    "frameAtMs": 40394,
+    "frameTimeMs": 40414,
+    "frame": "frames/000000040394.jpg",
+    "reason": "Circles this function",
+    "source": "draw",
+    "x": 0.3902,
+    "y": 0.4107
+  },
+  {
+    "timestampMs": 52152,
+    "frameAtMs": 52152,
+    "frameTimeMs": 52172,
+    "frame": "frames/000000052152.jpg",
+    "reason": "Highlights this spot",
+    "source": "flare",
+    "x": 0.2744,
+    "y": 0.4388
+  },
+  {
+    "timestampMs": 62162,
+    "frameAtMs": 62162,
+    "frameTimeMs": 62182,
+    "frame": "frames/000000062162.jpg",
+    "reason": "Clicked \"index.ts\"",
+    "source": "click",
+    "x": 0.1138,
+    "y": 0.2976
+  },
+  {
+    "timestampMs": 75252,
+    "frameAtMs": 75252,
+    "frameTimeMs": 75272,
+    "frame": "frames/000000075252.jpg",
+    "reason": "Highlights this spot",
+    "source": "flare",
+    "x": 0.2126,
+    "y": 0.4752
+  },
+  {
+    "timestampMs": 85132,
+    "frameAtMs": 85132,
+    "frameTimeMs": 85152,
+    "frame": "frames/000000085132.jpg",
+    "reason": "Clicked \"ci.yml\"",
+    "source": "click",
+    "x": 0.0987,
+    "y": 0.1612
+  }
+]

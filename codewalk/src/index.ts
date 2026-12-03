@@ -1,0 +1,12 @@
+export { parseArec, resolveArecPath, ArecError } from "./parser/arec.js";
+export { groupSegments } from "./parser/segments.js";
+export { indexRepo, type IndexedFile, type RepoIndex } from "./linker/indexRepo.js";
+export { extractSymbols } from "./linker/symbols.js";
+export { linkText, normalizeSpoken, type TextPass } from "./linker/match.js";
+export { buildTour } from "./tour/build.js";
+export { buildChapterDrafts } from "./tour/chapters.js";
+export { renderTourMarkdown, plain } from "./generator/markdown.js";
+export { writeTourOutputs } from "./generator/assets.js";
+export { enhanceTour, resolveProvider, type ModelProvider } from "./generator/llm.js";
+export { generate, UsageError, type GenerateOptions, type GenerateResult } from "./pipeline.js";
+export * from "./types.js";

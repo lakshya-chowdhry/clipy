@@ -1,0 +1,42 @@
+{
+  "events": [
+    {
+      "kind": "down",
+      "time_ms": 20065,
+      "x": 0.0712,
+      "y": 0.1304,
+      "button": "left"
+    },
+    {
+      "kind": "down",
+      "time_ms": 62162,
+      "x": 0.1138,
+      "y": 0.2976,
+      "button": "left"
+    },
+    {
+      "kind": "down",
+      "time_ms": 85132,
+      "x": 0.0987,
+      "y": 0.1612,
+      "button": "left"
+    }
+  ],
+  "click_elements": [
+    {
+      "time_ms": 20025,
+      "role": "AXStaticText",
+      "label": "pnpm-workspace.yaml"
+    },
+    {
+      "time_ms": 62122,
+      "role": "AXStaticText",
+      "label": "index.ts"
+    },
+    {
+      "time_ms": 85092,
+      "role": "AXStaticText",
+      "label": "ci.yml"
+    }
+  ]
+}

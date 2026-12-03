@@ -1,0 +1,28 @@
+{
+  "name": "@clipy/codewalk",
+  "version": "0.1.0",
+  "private": true,
+  "description": "CodeWalk: turn a 2-minute screen walkthrough of a codebase (a Clipy recording.arec) into an ARCHITECTURE_TOUR.md and a searchable tour.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": { "codewalk": "bin/codewalk.mjs" },
+  "files": ["dist", "bin", "web", "fixtures"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "demo": "node bin/codewalk.mjs demo"
+  },
+  "dependencies": {
+    "@clipy/local-config": "workspace:*",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0",
+    "vitest": "^4.1.4"
+  },
+  "engines": { "node": ">=20.19" }
+}

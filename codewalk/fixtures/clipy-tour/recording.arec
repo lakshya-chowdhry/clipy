@@ -1,0 +1,532 @@
+<!-- arec
+spec_version: 1.4
+profile: recording
+-->
+
+# Tour of the Clipy local repository
+
+## Metadata
+
+- Format: AREC (Agent Recording), recording profile, saved on this device
+- Spec version: 1.4
+- Status: Complete
+- Recording id: codewalk-demo-clipy-tour
+- Description (stated by the recorder): Synthetic walkthrough of the Clipy local repository, written for CodeWalk's offline demo. Nobody recorded it.
+- Duration: 97441 ms
+- Video: [recording.mp4](recording.mp4)
+- Audio: not retained
+- Full transcript: [transcript.json](transcript.json)
+- Recording metadata: [metadata.json](metadata.json)
+
+## Evidence boundaries
+
+Resolve relative paths against this document's directory. Moments combine deterministic interaction evidence (Flare highlights, pen drawings, clicks, pointer rests) with transcript-grounded picks; reasons use text and interactions only, not visual analysis. This recording is a fixture: no video exists.
+
+## Capture gaps
+
+- Video file is not included in this fixture.
+- No general visual analysis or browser diagnostics.
+
+## Important moments and screenshots
+
+Machine-readable frame index: [frames.json](frames.json).
+
+### 00:00:20.065
+
+- Moment: 20065 ms; frame requested at 20065 ms; extracted frame: 00:00:20.085 (20085 ms).
+- Evidence: Click; frame taken at the click
+- Pointer at frame (normalized capture space): x=0.0712, y=0.1304
+- Reason (recording evidence): Clicked "pnpm-workspace.yaml"
+
+![Screenshot at 00:00:20.085](frames/000000020065.jpg)
+
+### 00:00:27.731
+
+- Moment: 27731 ms; frame requested at 27731 ms; extracted frame: 00:00:27.751 (27751 ms).
+- Evidence: Flare highlight (hold-Control gesture); frame taken at the end of the sweep
+- Pointer at frame (normalized capture space): x=0.3318, y=0.4521
+- Reason (recording evidence): Highlights this spot
+
+![Screenshot at 00:00:27.751](frames/000000027731.jpg)
+
+### 00:00:40.394
+
+- Moment: 40394 ms; frame requested at 40394 ms; extracted frame: 00:00:40.414 (40414 ms).
+- Evidence: Pen drawing; frame taken when the drawing was complete
+- Pointer at frame (normalized capture space): x=0.3902, y=0.4107
+- Reason (recording evidence): Circles this function
+
+![Screenshot at 00:00:40.414](frames/000000040394.jpg)
+
+### 00:00:52.152
+
+- Moment: 52152 ms; frame requested at 52152 ms; extracted frame: 00:00:52.172 (52172 ms).
+- Evidence: Flare highlight (hold-Control gesture); frame taken at the end of the sweep
+- Pointer at frame (normalized capture space): x=0.2744, y=0.4388
+- Reason (recording evidence): Highlights this spot
+
+![Screenshot at 00:00:52.172](frames/000000052152.jpg)
+
+### 00:01:02.162
+
+- Moment: 62162 ms; frame requested at 62162 ms; extracted frame: 00:01:02.182 (62182 ms).
+- Evidence: Click; frame taken at the click
+- Pointer at frame (normalized capture space): x=0.1138, y=0.2976
+- Reason (recording evidence): Clicked "index.ts"
+
+![Screenshot at 00:01:02.182](frames/000000062162.jpg)
+
+### 00:01:15.252
+
+- Moment: 75252 ms; frame requested at 75252 ms; extracted frame: 00:01:15.272 (75272 ms).
+- Evidence: Flare highlight (hold-Control gesture); frame taken at the end of the sweep
+- Pointer at frame (normalized capture space): x=0.2126, y=0.4752
+- Reason (recording evidence): Highlights this spot
+
+![Screenshot at 00:01:15.272](frames/000000075252.jpg)
+
+### 00:01:25.132
+
+- Moment: 85132 ms; frame requested at 85132 ms; extracted frame: 00:01:25.152 (85152 ms).
+- Evidence: Click; frame taken at the click
+- Pointer at frame (normalized capture space): x=0.0987, y=0.1612
+- Reason (recording evidence): Clicked "ci.yml"
+
+![Screenshot at 00:01:25.152](frames/000000085132.jpg)
+
+## Interactions
+
+Full pointer, click, scroll and keyboard evidence: [recording.cursor.json](recording.cursor.json).
+
+First 3 clicks (full stream in sidecar):
+
+```json
+[
+  {
+    "kind": "down",
+    "time_ms": 20065,
+    "x": 0.0712,
+    "y": 0.1304,
+    "button": "left"
+  },
+  {
+    "kind": "down",
+    "time_ms": 62162,
+    "x": 0.1138,
+    "y": 0.2976,
+    "button": "left"
+  },
+  {
+    "kind": "down",
+    "time_ms": 85132,
+    "x": 0.0987,
+    "y": 0.1612,
+    "button": "left"
+  }
+]
+```
+
+## Transcript
+
+> 800–1161 ms: Hi,
+
+> 1345–1623 ms: this
+
+> 1660–1984 ms: is
+
+> 2035–2322 ms: a
+
+> 2360–2675 ms: quick
+
+> 2725–3003 ms: tour
+
+> 3040–3364 ms: of
+
+> 3415–3776 ms: the
+
+> 3840–4155 ms: Clipy
+
+> 4205–4520 ms: local
+
+> 4570–4867 ms: repository.
+
+> 5565–5889 ms: It
+
+> 5940–6264 ms: is
+
+> 6315–6602 ms: a
+
+> 6640–6918 ms: pnpm
+
+> 6955–7298 ms: workspace
+
+> 7360–7638 ms: with
+
+> 7675–7953 ms: four
+
+> 7990–8250 ms: TypeScript
+
+> 8285–8591 ms: packages
+
+> 8640–9001 ms: and
+
+> 9065–9352 ms: a
+
+> 9390–9705 ms: Tauri
+
+> 9755–10024 ms: desktop
+
+> 10060–10338 ms: app.
+
+> 11025–11312 ms: I
+
+> 11350–11628 ms: will
+
+> 11665–11943 ms: walk
+
+> 11980–12249 ms: through
+
+> 12285–12646 ms: how
+
+> 12710–12997 ms: a
+
+> 13035–13387 ms: screen
+
+> 13450–13793 ms: recording
+
+> 13855–14124 ms: becomes
+
+> 14160–14484 ms: an
+
+> 14535–14813 ms: AREC
+
+> 14850–15165 ms: file.
+
+> 17065–17428 ms: First,
+
+> 17611–17975 ms: pnpm-workspace.yaml
+
+> 18007–18333 ms: lists
+
+> 18383–18635 ms: the
+
+> 18699–19016 ms: packages
+
+> 19065–19345 ms: folder,
+
+> 19501–19753 ms: and
+
+> 19817–20069 ms: the
+
+> 20133–20422 ms: root
+
+> 20459–20804 ms: package.json
+
+> 20865–21117 ms: has
+
+> 21181–21433 ms: the
+
+> 21497–21823 ms: build
+
+> 21873–22125 ms: and
+
+> 22189–22478 ms: test
+
+> 22515–22832 ms: scripts.
+
+> 24731–25096 ms: Recording
+
+> 25158–25412 ms: starts
+
+> 25475–25821 ms: in
+
+> 25872–26135 ms: the
+
+> 26199–26490 ms: capture
+
+> 26526–26854 ms: package.
+
+> 27553–27890 ms: Build
+
+> 27940–28194 ms: ffmpeg
+
+> 28257–28557 ms: args
+
+> 28594–28940 ms: in
+
+> 28991–29264 ms: ffmpegArgs.ts
+
+> 29298–29552 ms: builds
+
+> 29615–29878 ms: the
+
+> 29942–30196 ms: ffmpeg
+
+> 30259–30550 ms: command
+
+> 30586–30849 ms: for
+
+> 30913–31167 ms: macOS,
+
+> 31350–31641 ms: Windows
+
+> 31677–31940 ms: and
+
+> 32004–32258 ms: Linux,
+
+> 32441–32704 ms: and
+
+> 32768–33068 ms: pick
+
+> 33105–33405 ms: H264
+
+> 33442–33733 ms: encoder
+
+> 33769–34060 ms: chooses
+
+> 34096–34433 ms: which
+
+> 34483–34774 ms: encoder
+
+> 34810–35156 ms: to
+
+> 35207–35507 ms: use.
+
+> 37394–37705 ms: Next
+
+> 37742–38016 ms: the
+
+> 38080–38428 ms: audio
+
+> 38478–38789 ms: goes
+
+> 38826–39183 ms: to
+
+> 39234–39508 ms: the
+
+> 39572–39865 ms: transcribe
+
+> 39900–40239 ms: package.
+
+> 40938–41231 ms: Transcribe
+
+> 41266–41614 ms: local
+
+> 41664–41975 ms: runs
+
+> 42012–42369 ms: an
+
+> 42420–42676 ms: on-device
+
+> 42738–43003 ms: speech
+
+> 43066–43331 ms: model,
+
+> 43514–43788 ms: and
+
+> 43852–44126 ms: the
+
+> 44190–44446 ms: providers
+
+> 44508–44773 ms: folder
+
+> 44836–45138 ms: handles
+
+> 45174–45439 ms: hosted
+
+> 45502–45841 ms: services
+
+> 45890–46201 ms: like
+
+> 46238–46577 ms: Deepgram
+
+> 46626–46900 ms: and
+
+> 46964–47266 ms: OpenAI.
+
+> 49152–49437 ms: The
+
+> 49501–49814 ms: moments
+
+> 49850–50163 ms: package
+
+> 50199–50512 ms: decides
+
+> 50548–50907 ms: which
+
+> 50957–51233 ms: frames
+
+> 51296–51609 ms: deserve
+
+> 51645–51976 ms: a
+
+> 52014–52355 ms: screenshot.
+
+> 53053–53375 ms: Plan
+
+> 53412–53725 ms: moments
+
+> 53761–54129 ms: in
+
+> 54180–54530 ms: index.ts
+
+> 54579–54929 ms: combines
+
+> 54978–55319 ms: highlights,
+
+> 55487–55754 ms: drawings,
+
+> 55936–56212 ms: clicks
+
+> 56275–56560 ms: and
+
+> 56624–56937 ms: pointer
+
+> 56973–57249 ms: rests.
+
+> 59162–59523 ms: Settings
+
+> 59572–59905 ms: live
+
+> 59942–60201 ms: in
+
+> 60252–60548 ms: the
+
+> 60612–60899 ms: config
+
+> 60962–61323 ms: package.
+
+> 62022–62355 ms: Load
+
+> 62392–62679 ms: config
+
+> 62742–62992 ms: reads
+
+> 63042–63338 ms: the
+
+> 63402–63735 ms: JSON
+
+> 63772–64022 ms: file,
+
+> 64192–64488 ms: and
+
+> 64552–64904 ms: environment
+
+> 64952–65230 ms: variables
+
+> 65292–65625 ms: like
+
+> 65662–65958 ms: the
+
+> 66022–66272 ms: model
+
+> 66322–66683 ms: provider
+
+> 66732–67093 ms: override
+
+> 67142–67438 ms: it,
+
+> 67622–67881 ms: so
+
+> 67932–68274 ms: a
+
+> 68312–68562 ms: local
+
+> 68612–68862 ms: model
+
+> 68912–69208 ms: can
+
+> 69272–69605 ms: pick
+
+> 69642–69929 ms: spoken
+
+> 69992–70353 ms: moments.
+
+> 72252–72587 ms: Finally
+
+> 72623–72930 ms: the
+
+> 72994–73329 ms: desktop
+
+> 73365–73709 ms: app.
+
+> 74396–74666 ms: In
+
+> 74717–75015 ms: mod.rs
+
+> 75078–75339 ms: under
+
+> 75389–75687 ms: local,
+
+> 75870–76131 ms: write
+
+> 76181–76525 ms: arec
+
+> 76562–76860 ms: builds
+
+> 76923–77194 ms: recording.arec:
+
+> 77254–77561 ms: the
+
+> 77625–77960 ms: moments
+
+> 77996–78248 ms: section,
+
+> 78417–78724 ms: the
+
+> 78788–79068 ms: interactions
+
+> 79129–79436 ms: and
+
+> 79500–79807 ms: the
+
+> 79871–80234 ms: transcript.
+
+> 82132–82450 ms: And
+
+> 82514–82795 ms: CI
+
+> 82846–83127 ms: in
+
+> 83178–83487 ms: ci.yml
+
+> 83550–83896 ms: builds,
+
+> 84052–84407 ms: type
+
+> 84444–84753 ms: checks
+
+> 84816–85134 ms: and
+
+> 85198–85470 ms: tests
+
+> 85520–85838 ms: the
+
+> 85902–86165 ms: packages
+
+> 86214–86495 ms: on
+
+> 86546–86855 ms: Linux.
+
+> 88768–89134 ms: That
+
+> 89171–89463 ms: is
+
+> 89514–89843 ms: the
+
+> 89907–90190 ms: tour:
+
+> 90240–90597 ms: record,
+
+> 90753–91018 ms: transcribe,
+
+> 91186–91552 ms: pick
+
+> 91589–91863 ms: moments,
+
+> 92032–92315 ms: write
+
+> 92365–92694 ms: the
+
+> 92758–93041 ms: AREC.
+
